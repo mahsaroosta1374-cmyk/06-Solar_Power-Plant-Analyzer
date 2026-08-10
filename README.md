@@ -370,4 +370,4 @@ The program can then be used to manage and analyze daily solar power plant recor
 
 ## Author
 
-Mahsa Rousta
+**Mahsa Rousta**
